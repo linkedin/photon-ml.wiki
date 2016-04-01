@@ -1,0 +1,22 @@
+### Design Notes<sup>1<sup>
+
+A "design note" is a piece of writing which is just slightly more formal than an email and represents tangible forward progress in understanding what we're trying to do.  Design notes should have a title, date, author and whatever content the author cares to provide for posterity.  Content is not strictly limited to design.  Things like postmortems, or optimization stories, are encouraged - anything with bearing on the design of a new system.
+Google Docs are the medium of choice as comments can be directly related to text and can be used either as a discussion (left in place) or as editorial suggestion (resolved after repair).
+
+Add new notes to the top
+
+Status is one of the following:
+
+  * **POR**: plan of record, things we are actively trying to do, implies "reviewed"
+  * **Proposal**: something intended to become plan-of-record
+  * **Reviewed**: someone else has read and understood. Reviewers add their names to the "Reviewed:" header.  Review does not indicate agreement or approval.
+  * **Draft**: work in progress
+  * **Live**: document attempts to track current reality
+  * **Obsolete**: the obsolete document should have a link to the replacement in the header.
+  * null/blank: none of the above, informal note
+
+[1] This format was borrowed (stolen) with permission from Scott Meyer
+
+Date | Status | Link | Author | Description
+---- | ------ | ---- | ------ | -----------
+2016-apr | POR | [Photon-ML / GAME Design Plan](https://docs.google.com/document/d/1C3bpdMBHTu3Q7Xquu9Yx_NH2m6zv4eZzvoYrJiKGi-A/edit?usp=sharing) | [@joshvfleming](https://github.com/joshvfleming) | A very high-level outline for the merged design of Photon-ML and GAME
