@@ -13,7 +13,7 @@ Status is one of the following:
   * **Obsolete**: the obsolete document should have a link to the replacement in the header.
   * null/blank: none of the above, informal note
 
-[1] This format was borrowed (stolen) with permission from Scott Meyer
+<sup>1</sup> This format was borrowed (stolen) with permission from Scott Meyer
 
 Date | Status | Link | Author | Description
 ---- | ------ | ---- | ------ | -----------
