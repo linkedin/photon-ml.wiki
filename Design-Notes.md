@@ -1,4 +1,4 @@
-A "design note"<sup>1<sup> is a piece of writing which is just slightly more formal than an email and represents tangible forward progress in understanding what we're trying to do.  Design notes should have a title, date, author and whatever content the author cares to provide for posterity.  Content is not strictly limited to design.  Things like postmortems, or optimization stories, are encouraged - anything with bearing on the design of a new system.
+A "design note"<sup>1</sup> is a piece of writing which is just slightly more formal than an email and represents tangible forward progress in understanding what we're trying to do.  Design notes should have a title, date, author and whatever content the author cares to provide for posterity.  Content is not strictly limited to design.  Things like postmortems, or optimization stories, are encouraged - anything with bearing on the design of a new system.
 Google Docs are the medium of choice as comments can be directly related to text and can be used either as a discussion (left in place) or as editorial suggestion (resolved after repair).
 
 Add new notes to the top
