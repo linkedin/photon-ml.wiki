@@ -18,5 +18,6 @@ Status is one of the following:
 
 Date | Status | Link | Author | Description
 ---- | ------ | ---- | ------ | -----------
+2016-apr | Proposal | [Photon / GAME Optimization Design Proposal](https://docs.google.com/document/d/1Cv2FO8EVGDP1W3wDK2NIljN3Wbu8rxSSglB-3B4E2Ts) | [@joshvfleming](https://github.com/joshvfleming) | Photon / GAME Optimization Design Proposal
 2016-apr | Proposal | [Objective Function Design Plan](https://docs.google.com/document/d/17UfDt75YSpyqC5i5Boc_TnNRICdK-GsuonPYmvc6kE4/edit?usp=sharing) | [@ashelkovnykov](https://github.com/ashelkovnykov) | A detailed design plan for the structure of objective loss functions in Photon
 2016-apr | POR | [Photon-ML / GAME Design Plan](https://docs.google.com/document/d/1C3bpdMBHTu3Q7Xquu9Yx_NH2m6zv4eZzvoYrJiKGi-A/edit?usp=sharing) | [@joshvfleming](https://github.com/joshvfleming) | A very high-level outline for the merged design of Photon-ML and GAME
