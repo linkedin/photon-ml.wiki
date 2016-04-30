@@ -1,1 +1,1 @@
-Welcome to the photon-ml wiki!
+Check out the [[Design Notes]] to see what's coming in Photon ML.
