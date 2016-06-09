@@ -18,7 +18,7 @@ Status is one of the following:
 
 Date | Status | Link | Author | Description
 ---- | ------ | ---- | ------ | -----------
-2016-jun | Proposal | [Modified Objective Function Design Plan](https://docs.google.com/document/d/1g718CGM1W6aKlfb79pyuHUK7s9GYtrVawOPAWEpnwGM/edit?usp=sharing) | [@ashelkovnykov](https://github.com/ashelkovnykov) | Proposal for the refactor of the current (June 2016) objective function structure.
+2016-jun | POR | [Modified Objective Function Design Plan](https://docs.google.com/document/d/1g718CGM1W6aKlfb79pyuHUK7s9GYtrVawOPAWEpnwGM/edit?usp=sharing) | [@ashelkovnykov](https://github.com/ashelkovnykov) | Proposal for the refactor of the current (June 2016) objective function structure.
 2016-apr | POR | [Photon / GAME Optimization Design Proposal](https://docs.google.com/document/d/1Cv2FO8EVGDP1W3wDK2NIljN3Wbu8rxSSglB-3B4E2Ts) | [@joshvfleming](https://github.com/joshvfleming) | Photon / GAME Optimization Design Proposal
 2016-apr | Obsolete | [Objective Function Design Plan](https://docs.google.com/document/d/17UfDt75YSpyqC5i5Boc_TnNRICdK-GsuonPYmvc6kE4/edit?usp=sharing) | [@ashelkovnykov](https://github.com/ashelkovnykov) | Upon second consideration, this plan is not optimal. It has been abandoned in favor of a more rigid factory pattern. If necessary, we can return to it in the future.
 2016-apr | POR | [Photon-ML / GAME Design Plan](https://docs.google.com/document/d/1C3bpdMBHTu3Q7Xquu9Yx_NH2m6zv4eZzvoYrJiKGi-A/edit?usp=sharing) | [@joshvfleming](https://github.com/joshvfleming) | A very high-level outline for the merged design of Photon-ML and GAME
