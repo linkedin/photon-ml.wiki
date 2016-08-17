@@ -10,3 +10,8 @@ To access the Photon ML Tutorial, navigate to [http://localhost:5334/tutorial](h
 ### Teardown
 
 Shut down the tutorial container using the command `docker stop photon-ml-tutorial`. Next, remove the tutorial container by running `docker rm photon-ml-tutorial`. You can also remove the tutorial image by running `docker rmi linkedin/photon-ml-tutorial`.
+
+### Screenshots 
+
+![Jupyter Notebook](https://cloud.githubusercontent.com/assets/595774/17752276/e8fe629e-647f-11e6-84a5-17aa8acef561.png)
+![Rating App](https://cloud.githubusercontent.com/assets/595774/17752275/e8efe002-647f-11e6-87bf-895dbe133ccb.png)
