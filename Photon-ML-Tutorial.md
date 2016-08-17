@@ -41,7 +41,7 @@ Coming soon!
  2. Remove the tutorial container
 
   ```
- docker rm photon-tutorial
+ docker rm tutorial
  ```
 
  3. Remove the tutorial image (Optional)
