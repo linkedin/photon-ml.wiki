@@ -1,3 +1,7 @@
+ * [Slides](#slides)
+ * [Setup](#setup)
+ * [Teardown](#teardown)
+
 ### Slides
 Coming soon!
 
