@@ -1,4 +1,3 @@
-## Photon ML Tutorial
 ### Slides
 Coming soon!
 
