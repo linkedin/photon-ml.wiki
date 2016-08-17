@@ -1,55 +1,12 @@
- * [Slides](#slides)
- * [Setup](#setup)
- * [Teardown](#teardown)
-
-### Slides
-[https://docs.google.com/presentation/d/1vHanpK3KLIVgdDIHYRehUeyb04Hc2AasbBHs4InVPSU](https://docs.google.com/presentation/d/1vHanpK3KLIVgdDIHYRehUeyb04Hc2AasbBHs4InVPSU)
+The Photon ML Tutorial is a Jupyter notebook and web app developed to demonstrate how you can use generalized linear mixed-effect models to personalize a recommendation system. We originally presented this tutorial at KDD 2016, and prepared some introductory slides providing an overview of the generalized linear mixed-effect models implemented within Photon's GAME module that you can view [here](https://docs.google.com/presentation/d/1vHanpK3KLIVgdDIHYRehUeyb04Hc2AasbBHs4InVPSU).
 
 ### Setup
+Our tutorial runs in Docker. You will need to install Docker or Docker Toolbox on your system to use it. To install Docker, visit https://docs.docker.com/engine/installation/ and follow the instructions to download and install Docker for your operating system. After you have installed Docker, launch the Docker daemon (this happens automatically on some systems). 
 
- 1. Install Docker
-    1. Visit https://docs.docker.com/engine/installation/ (search "install Docker", it's the first result)
-    2. Follow the instructions to download and install Docker for your operating system
- 2. Launch the Docker daemon (this happens automatically on some systems)
- 3. Install the Photon ML Tutorial Image
-    1. In your terminal, run:
+The next step is to install and launch the Photon ML Tutorial Docker image. In your terminal, run `docker pull linkedin/photon-ml-tutorial`. Launch a container for the tutorial image by running `docker run -dit -p 5334:80 --name photon-ml-tutorial linkedin/photon-ml-tutorial`. You can verify that the container is running using `docker ps`.
 
-     ```
-    docker pull linkedin/photon-ml-tutorial
-    ```
-
- 4. Launch the Photon ML Tutorial
-    1. Launch a container for the tutorial image:
-
-     ```
-    docker run -dit -p 5334:80 --name tutorial linkedin/photon-ml-tutorial
-    ```
-
-    2. Verify that a container is running the image:
-
-     ```
-    docker ps
-    ```
-
- 5. Access the Photon-ML Tutorial App
-    1. Navigate to [http://localhost:5334/tutorial](http://localhost:5334/tutorial)
+To access the Photon ML Tutorial, navigate to [http://localhost:5334/tutorial](http://localhost:5334/tutorial). If you are using Docker Toolbox and the app does not load using the above URL, run `docker-machine ls` to get the ip for the tutorial app and navigate to `http://<ip>:5334/tutorial`. The tutorial contains detailed instructions on how to run it within the Jupyter notebook.
 
 ### Teardown
 
- 1. Shutdown the tutorial container
-
-  ```
- docker stop photon-tutorial
- ```
-
- 2. Remove the tutorial container
-
-  ```
- docker rm tutorial
- ```
-
- 3. Remove the tutorial image (Optional)
-
-  ```
- docker rmi linkedin/photon-ml-tutorial
- ```
+Shut down the tutorial container using the command `docker stop photon-ml-tutorial`. Next, remove the tutorial container by running `docker rm photon-ml-tutorial`. You can also remove the tutorial image by running `docker rmi linkedin/photon-ml-tutorial`.
