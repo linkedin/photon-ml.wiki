@@ -30,7 +30,7 @@ Coming soon!
  5. Access the Photon-ML Tutorial App
     1. Navigate to [http://localhost:5334/tutorial](http://localhost:5334/tutorial)
 
-#### Teardown
+### Teardown
 
  1. Shutdown the tutorial container
 
