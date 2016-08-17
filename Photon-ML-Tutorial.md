@@ -3,7 +3,7 @@
  * [Teardown](#teardown)
 
 ### Slides
-Coming soon!
+[https://docs.google.com/presentation/d/1vHanpK3KLIVgdDIHYRehUeyb04Hc2AasbBHs4InVPSU](https://docs.google.com/presentation/d/1vHanpK3KLIVgdDIHYRehUeyb04Hc2AasbBHs4InVPSU)
 
 ### Setup
 
