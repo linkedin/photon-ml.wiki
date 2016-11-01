@@ -18,6 +18,7 @@ Status is one of the following:
 
 Date | Status | Link | Author | Description
 ---- | ------ | ---- | ------ | -----------
+2016-aug | POR | [Distributed/Non-distributed Code Split Plan](https://docs.google.com/document/d/1GTMrYtCrLXApe72AuzMjZNXJHux6c0_cUhNx0Ln1SaY/edit?usp=sharing) | [@ashelkovnykov](https://github.com/ashelkovnykov) | Proposal to split the OptimizationProblem class into two: one for distributed fixed effect problems and one for localized random effect problems.
 2016-jul | Live | [GAME Fixed Effect Additions Performance Evaluation](https://docs.google.com/document/d/1KRUHPVHhRu-n9ZJigzF_89jBC1OAaPZFo_HEDzwokFY/edit?usp=sharing) | [@ashelkovnykov](https://github.com/ashelkovnykov) | Performance comparison between pre-123 Photon and post-143 GAME (fixed effect only).
 2016-jun | POR | [Modified Objective Function Design Plan](https://docs.google.com/document/d/1g718CGM1W6aKlfb79pyuHUK7s9GYtrVawOPAWEpnwGM/edit?usp=sharing) | [@ashelkovnykov](https://github.com/ashelkovnykov) | Proposal for the refactor of the current (June 2016) objective function structure.
 2016-apr | POR | [Photon / GAME Optimization Design Proposal](https://docs.google.com/document/d/1Cv2FO8EVGDP1W3wDK2NIljN3Wbu8rxSSglB-3B4E2Ts) | [@joshvfleming](https://github.com/joshvfleming) | Photon / GAME Optimization Design Proposal
