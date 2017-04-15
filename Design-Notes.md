@@ -18,6 +18,7 @@ Status is one of the following:
 
 Date | Status | Link | Author | Description
 ---- | ------ | ---- | ------ | -----------
+2017-apr | Draft | [Hyperparameter tuning](https://docs.google.com/document/d/158Kjt4mbZrXWYFpo-ZElZ7ZU5ug8ZU5FQmap4YIVeT0/edit?usp=sharing)
 2017-mar | Draft | [Photon-ML Input Parameters Refactor Proposal](https://docs.google.com/document/d/1lCKAaAHeTaKiCjtOGqnhe3nN5v40Oa8EtA-lm-u7lUY/edit?usp=sharing) | [@ashelkovnykov](https://github.com/ashelkovnykov) | Proposal to refactor the way drivers in photon-client handle command line input.
 2017-feb | POR | [Photon-ML Module Refactor Proposal](https://docs.google.com/document/d/17eeDqih_Ucxn8XBO1qkxIZavEvlNq9HIdsMNFr-m60E/edit?usp=sharing) | [@ashelkovnykov](https://github.com/ashelkovnykov) | Proposal to split the code contained in the photon-ml module into multiple modules.
 2016-aug | POR | [Distributed/Non-distributed Code Split Plan](https://docs.google.com/document/d/1GTMrYtCrLXApe72AuzMjZNXJHux6c0_cUhNx0Ln1SaY/edit?usp=sharing) | [@ashelkovnykov](https://github.com/ashelkovnykov) | Proposal to split the OptimizationProblem class into two: one for distributed fixed effect problems and one for localized random effect problems.
