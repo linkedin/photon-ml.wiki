@@ -17,7 +17,7 @@ Shut down the tutorial container using the command `docker stop photon-ml-tutori
 
 ### Video
 
-Follow [this link](http://videolectures.net/kdd2016_tutorial_recommender_systems/) to view a recording of this tutorial presented at KDD 2016.
+Follow [this link](http://videolectures.net/kdd2016_tutorial_recommender_systems/) to view a recording of an older version of this tutorial presented at KDD 2016.
 
 ### Screenshots 
 
