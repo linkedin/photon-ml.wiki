@@ -18,6 +18,7 @@ Status is one of the following:
 
 Date | Status | Link | Author | Description
 ---- | ------ | ---- | ------ | -----------
+2018-aug | Proposal | [Learning to Rank in Photon-ML](https://docs.google.com/document/d/1hkQVzMQIKi_rdDDoJaoWYAb6TkZVaYav1TkBbnH22yI) | Design proposal for learning to rank objectives
 2017-apr | POR | [Bayesian Hyperparameter Optimization in Photon-ML](https://docs.google.com/document/d/158Kjt4mbZrXWYFpo-ZElZ7ZU5ug8ZU5FQmap4YIVeT0/edit?usp=sharing) | [@joshvfleming](https://github.com/joshvfleming) | Design proposal for a hyperparameter tuning module
 2017-mar | POR | [Photon-ML Parameters and Client Refactor](https://docs.google.com/document/d/1lCKAaAHeTaKiCjtOGqnhe3nN5v40Oa8EtA-lm-u7lUY/edit?usp=sharing) | [@ashelkovnykov](https://github.com/ashelkovnykov) | Proposal to refactor the way drivers in photon-client handle command line input.
 2017-feb | POR | [Photon-ML Module Refactor Proposal](https://docs.google.com/document/d/17eeDqih_Ucxn8XBO1qkxIZavEvlNq9HIdsMNFr-m60E/edit?usp=sharing) | [@ashelkovnykov](https://github.com/ashelkovnykov) | Proposal to split the code contained in the photon-ml module into multiple modules.
